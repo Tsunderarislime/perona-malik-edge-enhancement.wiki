@@ -1,4 +1,3 @@
-# perona-malik-edge-enhancement
 In short, this is just a forward-Euler time-stepping scheme combined with a finite difference spatial differentiation scheme.
 
 The initial condition of the system is the image that you chose to run the algorithm on. 
