@@ -4,7 +4,7 @@ The initial condition of the system is the image that you chose to run the algor
 
 For terminology, let:
 - $I_{i, j}^t$ be the **intensity** of the pixel located at $(i, j)$, at time $t$. Under normal circumstances, this value should lie in the range $[0, 1]$. Note that in this Python implementation, $i$ is the vertical position and $j$ is the horizontal position. $i+1$ is south of $i$ and $j+1$ is east of $j$.
-- $\lambda$ be the **time-step size** for the forward-Euler time-stepping scheme. For this to be stable, this should lie within the range $(0, 0.25]$.
+- $\lambda$ be the **time-step size** for the forward-Euler time-stepping scheme. For this to be stable, this should lie within the range $(0, 0.25]$. See [this page](Stability) to learn more about the stability of the algorithm.
 - $d_D^t$ be the **difference** between the pixel located at $(i, j)$ and the cardinal direction $D$. This is also at time $t$. For example, $d_N^t$ (north) would be $I_{i-1,j}^t - I_{i, j}^t$. Under normal circumstances (intensities lie in range $[0, 1]$), this difference can only lie in the range $[-I_{i,j}^t, -I_{i,j}^t + 1]$.
 - $c_D^t$ be the **scalar** for the cardinal direction $D$, at time $t$. This scalar quantity is determined by the function $g(\nabla I)$. As seen by the selection for the function $g$, this quantity lies in the range $[0, 1]$.
 - $g$ be a **monotonically deceasing function** whose output lies in the range $[0, 1]$. This function $g$ takes the magnitude of the image gradient $\nabla I$ as the input.
